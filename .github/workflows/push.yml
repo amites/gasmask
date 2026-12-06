@@ -1,6 +1,9 @@
 name: "on-push"
 on:
-  - push
+  push:
+    branches:
+      - master
+  pull_request:
 jobs:
   build:
     name: Build (${{ matrix.runner }}, Xcode ${{ matrix.xcode }})
